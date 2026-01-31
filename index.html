@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EventEase</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+
+</head>
+<body>
+  <!-- <div class="container-fluid"> -->
+  <!-- <div class="container"> -->
+  <div class="container-fluid ">
+    <!-- <h1>EventEase - Event Management</h1> -->
+  </div>
+  <div id="event-list">
+    <h2>Upcoming Events</h2>
+    <!--calender display-->
+    <div class="search">
+      <form class="d-flex" action="#" method="GET">
+        <input class="form-control me-2" type="search" name="query" placeholder="Search events..." aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://th.bing.com/th/id/R.19db5535f9dabae7506b4813dacd0ba8?rik=dM6mEC1ceBZLUA&pid=ImgRaw&r=0" class="card-img-top" alt="music-show">
+      <div class="card-body">
+        <h5 class="card-title">Bollywood Unplugged</h5>
+        <p class="card-text">Date: 25th July,2025</p>
+        <p class="card-text">Time: 7pm onwards</p>
+        <p class="card-text">Venue: JLN Stadium, Delhi</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="cameron-gould-study-of-the-starry-night-vincent-van-gogh-2400.jpg" class="card-img-top" alt="art-exhibition">
+      <div class="card-body">
+        <h5 class="card-title">The Starry Night-Vincent Van Gogh</h5>
+        <p class="card-text">Date: 27th July,2025</p>
+        <p class="card-text">Time: 11am onwards</p>
+        <p class="card-text">Venue: KNMA Museum, Delhi</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://th.bing.com/th/id/OIP.zo8Jt-ZczllP9T586oy_CAHaE8?r=0&rs=1&pid=ImgDetMain" class="card-img-top" alt="Book-fair">
+      <div class="card-body">
+        <h5 class="card-title">LitUp! – The Book Carnival</h5>
+        <p class="card-text">Date: 5th August,2025</p>
+        <p class="card-text">Time: 11am onwards</p>
+        <p class="card-text">Venue: India Habitat Centre, Delhi</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="https://www.brisbanecomedyfestival.com/wp-content/uploads/2024/11/BCF25-Gala-Hero--1536x1024.jpg" class="card-img-top" alt="Standup">
+      <div class="card-body">
+        <h5 class="card-title">Comic Hour-Standup Comedy Show</h5>
+        <p class="card-text">Date: 10th July,2025</p>
+        <p class="card-text">Time: 4pm onwards</p>
+        <p class="card-text">Venue: Siri Fort Auditorium, Delhi</p>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="card h-100">
+    <img src="https://th.bing.com/th/id/R.19db5535f9dabae7506b4813dacd0ba8?rik=dM6mEC1ceBZLUA&pid=ImgRaw&r=0" class="card-img-top" alt="music-show">
+    <div class="card-body">
+      <h5 class="card-title">Music Show</h5>
+      <p class="card-text">Date: 25th June,2025</p>
+      <p class="card-text">Time: 7pm onwards</p>
+      <p class="card-text">Venue: JLN Stadium, Delhi</p>
+    </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="card h-100">
+    <img src="https://th.bing.com/th/id/R.19db5535f9dabae7506b4813dacd0ba8?rik=dM6mEC1ceBZLUA&pid=ImgRaw&r=0" class="card-img-top" alt="music-show">
+    <div class="card-body">
+      <h5 class="card-title">Music Show</h5>
+      <p class="card-text">Date: 25th June,2025</p>
+      <p class="card-text">Time: 7pm onwards</p>
+      <p class="card-text">Venue: JLN Stadium, Delhi</p>
+    </div>
+  </div>
+</div>
+
+      <!-- Events will be displayed here -->
+    </div>
+  <div id="your-event">
+    <h2>Want to list Your Event?</h2>
+    <button class="list-eventForm" type="submit">Click Here</button>
+    <!--will link a form to add event-->
+    <div id="eventForm" style="display: none; margin-top: 20px;">
+  <form id="newEventForm" style="max-width: 600px; margin: 0 auto;" enctype="multipart/form-data">
+    <div class="mb-3">
+      <label for="eventName" class="form-label">Event Name</label>
+      <input type="text" class="form-control" id="eventName" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="eventDate" class="form-label">Date</label>
+      <input type="date" class="form-control" id="eventDate" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="eventTime" class="form-label">Time</label>
+      <input type="time" class="form-control" id="eventTime" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="eventVenue" class="form-label">Venue</label>
+      <input type="text" class="form-control" id="eventVenue" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="eventImage" class="form-label">Image</label>
+      <input type="file" class="form-control" id="eventImage" accept="image/*" required>
+    </div>
+
+    <button type="submit" class="btn btn-success">Add Event</button>
+  </form>
+</div>
+
+
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+  <script src="server.js"></script>
+</body>
+<footer>
+  <p>Created by Divya Gupta</p>
+</footer>
+</html>
